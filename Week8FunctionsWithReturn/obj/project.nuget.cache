@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "JejGERsfa9tPTre0uUi8xA9wQMZO+VVorcsvx4L8LI3S+BsVWQL8zY7JtyKuOJXhCc+OOcPlY7hSgy20Vrwm0A==",
+  "success": true,
+  "projectFilePath": "/Users/viktoriakrusenvald/Projects/Week8FunctionsWithReturn/Week8FunctionsWithReturn/Week8FunctionsWithReturn.csproj",
+  "expectedPackageFiles": [
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.31/microsoft.aspnetcore.app.ref.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.host.osx-arm64/6.0.31/microsoft.netcore.app.host.osx-arm64.6.0.31.nupkg.sha512",
+    "/Users/viktoriakrusenvald/.nuget/packages/microsoft.netcore.app.ref/6.0.31/microsoft.netcore.app.ref.6.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}
